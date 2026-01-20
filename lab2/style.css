@@ -1,0 +1,49 @@
+/* 2.a - All text 1.5x larger and red */
+body {
+    font-size: 1.5em;
+    color: red;
+}
+
+/* 2.b - Remove underline from links inside list items, shift list left */
+li a {
+    text-decoration: none;
+}
+
+li {
+    margin-left: -3em;
+}
+
+/* 2.c - Background image halfway down, tiled horizontally, fixed */
+body {
+    background-image: url("background.jpg");
+    background-repeat: repeat-x;
+    background-position: center 50%;
+    background-attachment: fixed;
+}
+
+/* 2.d - h1 blue, links blue, no underline, hover background yellow */
+h1 {
+    color: blue;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: yellow;
+}
+
+/* 2.e - h1 and h2 padding, border, margin */
+h1 {
+    padding: 0.8em;
+    border-style: dashed;
+    margin: 0.8em;
+}
+
+h2 {
+    padding: 0.5em;
+    border-style: dotted;
+    margin: 0.5em;
+}
